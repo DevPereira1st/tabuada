@@ -3,7 +3,7 @@
 int main() {
     int numero, i; //define variavel
 
-    printf("Digite um número de 0 a 10 para calcularmos a tabuada... ");
+    printf("Digite um número de 0 - 10 para calcularmos a tabuada...:\n");
     scanf("%d", &numero); // pega o número escolhido pelo usuário.
 
     for (i = 0; i <= 10; i++)  //define i como 0; verifica  se i é menor ou igual a 10; incremento.
